@@ -1,8 +1,9 @@
 {
     "name": "SIA2MQTT4HA",
-    "version": "0.2.1",
+    "version": "0.3.1",
     "slug": "sia2mqtt4ha",
     "description": "Service that acts as an alarm receiving centre for Honeywell Flex alarm panels",
+    "url": "https://github.com/666djb/SIA2MQTT4HA",
     "arch": [
         "armhf",
         "armv7",
@@ -30,6 +31,12 @@
         "sia": {
             "port": 10002
         },
+        "mtech": {
+            "panelIp": "192.168.x.x",
+            "panelPort": 10001,
+            "userPin": "",
+            "userIndex": 1
+        },
         "zones": [
             {"number": "1001", "name": "Front Door", "type": "door"},
             {"number": "1002", "name": "Hall PIR", "type": "pir"}
@@ -45,6 +52,12 @@
         },
         "sia": {
             "port": "int"
+        },
+        "mtech": {
+            "panelIp": "str",
+            "panelPort": "int",
+            "userPin": "str",
+            "userIndex": "int"
         },
         "zones": [
             {"number": "str?", "name": "str?", "type": "str?"}

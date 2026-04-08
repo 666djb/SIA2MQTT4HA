@@ -1,4 +1,5 @@
 myoptions.json
+options.json
 user.json
 dist/
 node_modules/
@@ -142,3 +143,7 @@ typings/
 
 # next.js build output
 .next
+
+# Local dev / AI memory
+.claude/
+_arch/
